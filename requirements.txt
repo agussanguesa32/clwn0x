@@ -1,0 +1,5 @@
+cryptography==46.0.3
+flet==0.28.3
+pyperclip==1.9.0
+bcrypt==4.2.1
+pgpy==0.6.0
