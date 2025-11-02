@@ -115,10 +115,6 @@ chmod 600 private_key.pem
 
 - cryptography, flet, pyperclip, bcrypt, pgpy
 
-## 📄 License
-
-MIT
-
 ## 🙌 Contributing
 
 Issues and PRs are welcome. Please propose improvements and bug fixes.
