@@ -25,7 +25,7 @@ Create a virtual environment and install dependencies.
 
 ```bash
 # 1) Clone the repository
-git clone <your-repo-url> clwn0x && cd clwn0x
+git clone https://github.com/agussanguesa32/clwn0x && cd clwn0x
 
 # 2) Create and activate a virtual env
 python -m venv venv
